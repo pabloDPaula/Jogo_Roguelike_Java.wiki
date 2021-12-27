@@ -51,19 +51,36 @@ Mostra seus status e o do monstro que você está lutando
 ![status](https://user-images.githubusercontent.com/94473185/147501149-f8be0afa-d9bb-4fde-adc0-38ca3169dd83.PNG)
 
 __________________________________________________________________________________________________________________________________________
-**TIPO DE MONSTROS**
+## TIPO DE MONSTROS
 
-- **Orc**
+### **Orc**
 
 Habilidade: Usa furia quando menos da metade da vida
 
 ![Orc](https://user-images.githubusercontent.com/94473185/147501601-0b5204de-2bcd-4901-b4bc-dca7b90a5f13.PNG)
 
-- **Troll**
+* Normal
+
+![orcnormal](https://user-images.githubusercontent.com/94473185/147503827-04d39618-0dab-49b1-822a-befd657a72bf.PNG)
+
+* Boss
+
+![orcboss](https://user-images.githubusercontent.com/94473185/147503833-69897fd1-72e2-4be5-b1ae-5bb0e2dc771b.PNG)
+
+### **Troll**
 
 Habilidade: Usa regenera para curar +5 de vida
 
 ![troll](https://user-images.githubusercontent.com/94473185/147501858-c77e547c-6f44-412c-b232-eda0afda3e23.PNG)
+
+* Normal
+
+![trollnormal](https://user-images.githubusercontent.com/94473185/147504028-562622fe-a2b4-4407-b5ea-6b22f33e24af.PNG)
+
+* Boss
+
+![trollboss](https://user-images.githubusercontent.com/94473185/147504032-fee98d83-40ec-4b3f-aca5-16b4ed9637da.PNG)
+
 
 ***
 MORTE DO PERSONAGEM
