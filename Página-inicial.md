@@ -1,0 +1,1 @@
+Abaixo um manual do jogo com imagens e seu funcionamento
