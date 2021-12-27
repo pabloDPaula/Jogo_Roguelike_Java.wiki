@@ -1,4 +1,4 @@
-# INICIO
+# EXECUTANDO 
 Assim que você executar o código Start.java no projeto usando NetBeans, deverá aparecer essas opções 
 
 ![inicial](https://user-images.githubusercontent.com/94473185/147498986-df62127b-6bfc-4efb-a92c-903767330d19.PNG)
