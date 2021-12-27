@@ -83,7 +83,7 @@ Habilidade: Usa regenera para curar +5 de vida
 
 
 ***
-MORTE DO PERSONAGEM
+## MORTE DO PERSONAGEM
 
 ![morto](https://user-images.githubusercontent.com/94473185/147502203-abfea370-62e3-44fa-b80c-db57d31d0e24.PNG)
 
